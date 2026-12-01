@@ -1,4 +1,4 @@
-# Enpowergreentech
+# Enpower Greentech
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,13 +64,13 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Enpower Greentech develops and manufactures solid-state batteries exceeding 500 Wh/kg for aviation, robotics, marine, and commercial vehicles. The company focuses on high-energy-density battery solutions to enable longer-range electric flight, autonomous underwater vessels, and heavy-duty transport. Their technology aims to reduce weight and increase efficiency across multiple sectors, positioning them as a key innovator in the clean energy and advanced mobility markets.
+Enpower Greentech develops and manufactures semi-solid, quasi-solid and all-solid-state battery technologies with energy densities exceeding 500 Wh/kg. Founded in 2012, the company operates globally with R&D and production facilities in the United States, China, Japan and Germany, and has shipped over 3 million solid-state cells to customers in aerospace, robotics, automotive and industrial sectors. It partners with leading universities and OEMs to advance battery safety, performance and scalability.
 
-**Areas:** Energy · Batteries · CleanTech · Aviation · Robotics
+**Areas:** Company · Battery · Energy · Solid-State · Manufacturing · Aerospace
 
-## Enpowergreentech on APIs.io
+## Enpower Greentech on APIs.io
 
-Everything profiled for Enpowergreentech is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/enpowergreentech/](https://apis.io/providers/enpowergreentech/)** — or go straight to one of the APIs or properties below.
+Everything profiled for Enpower Greentech is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/enpowergreentech/](https://apis.io/providers/enpowergreentech/)** — or go straight to one of the APIs or properties below.
 
 ### Published properties
 
@@ -80,7 +80,7 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Enpowergreentech Domain Security](https://apis.io/security/enpowergreentech/enpowergreentech-domain-security/)
+- [Enpower Greentech Domain Security](https://apis.io/security/enpowergreentech/enpowergreentech-domain-security/)
 
 ## Where to find this API
 
@@ -140,7 +140,7 @@ The rubric is published at [github.com/api-evangelist/kin-score](https://github.
 
 API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
 
-The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Enpowergreentech: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Enpower Greentech: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
 
 ## Open an issue
 
